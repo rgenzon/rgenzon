@@ -1,4 +1,4 @@
-<a href="https://rgenzon.com"><picture><source media="(max-width: 600px)" srcset="assets/header-story-phone.svg"><img src="assets/header-story.svg" alt="I started building apps because we needed them. First for myself, then for my wife’s business and our family’s. I ended up enjoying it, so now I build for clients and customers too." width="100%"></picture></a>
+<a href="https://rgenzon.com"><picture><source media="(max-width: 600px)" srcset="assets/header-rg-phone.svg"><img src="assets/header-rg.svg" alt="I started building apps because we needed them. First for myself, then for my wife’s business and our family’s. I ended up enjoying it, so now I build for clients and customers too." width="100%"></picture></a>
 
 Hi, I’m Rg. I run Enzon Media and serve in the U.S. Navy. I build apps that solve something people actually need.
 
