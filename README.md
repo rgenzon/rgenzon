@@ -1,4 +1,4 @@
-<a href="https://rgenzon.com"><picture><source media="(max-width: 600px)" srcset="assets/banner-phone.svg"><img src="assets/banner.svg" alt="I started building apps because we needed them. First for myself, then for my wife’s business and our family’s. I ended up enjoying it, so now I build for clients and customers too." width="100%"></picture></a>
+<a href="https://rgenzon.com"><picture><source media="(max-width: 600px)" srcset="assets/header-story-phone.svg"><img src="assets/header-story.svg" alt="I started building apps because we needed them. First for myself, then for my wife’s business and our family’s. I ended up enjoying it, so now I build for clients and customers too." width="100%"></picture></a>
 
 Hi, I’m Rg. I run Enzon Media and serve in the U.S. Navy. I build apps that solve something people actually need.
 
@@ -23,7 +23,7 @@ Hi, I’m Rg. I run Enzon Media and serve in the U.S. Navy. I build apps that so
 <a href="https://wimlet.com"><img src="assets/products/wimlet.webp" alt="Wimlet: playful water and break reminders on your Mac." width="415"></a>
 <a href="https://bannertrackr.com"><img src="assets/products/bannertrackr.webp" alt="BannerTrackr: track banner views and clicks across sites and newsletters." width="415"></a>
 <a href="https://wumpy.co"><img src="assets/products/wumpy.webp" alt="Wumpy: a free memorial for a pet who has passed away." width="415"></a>
-<a href="https://rgenzon.com/about/"><img src="assets/products/factory.webp" alt="My software factory: how I build all of these, with help from AI agents." width="415"></a>
+<a href="https://rgenzon.com/about/"><img src="assets/products/software-factory.webp" alt="My software factory: how I build all of these, with help from AI agents." width="415"></a>
 </p>
 
 ## Try one from your AI app
