@@ -1,6 +1,6 @@
-<a href="https://rgenzon.com"><picture><source media="(max-width: 600px)" srcset="assets/banner-phone.svg"><img src="assets/banner.svg" alt="Making software better. I started building so my agency clients and our family businesses could have better software." width="100%"></picture></a>
+<a href="https://rgenzon.com"><picture><source media="(max-width: 600px)" srcset="assets/banner-phone.svg"><img src="assets/banner.svg" alt="I started building apps because we needed them. First for myself, then for my wife’s business and our family’s. I ended up enjoying it, so now I build for clients and customers too." width="100%"></picture></a>
 
-I’m Rg Enzon, founder of Enzon Media and a U.S. Navy Sailor. Some of these began as tools I needed myself. The goal is bigger than that: software that works better for the people who rely on it every day.
+Hi, I’m Rg. I run Enzon Media and serve in the U.S. Navy. I try to build apps that solve something people actually need.
 
 <p>
 <a href="https://rgenzon.com"><img src="assets/products/key-website.png" alt="rgenzon.com" height="50" width="134"></a>
@@ -23,11 +23,11 @@ I’m Rg Enzon, founder of Enzon Media and a U.S. Navy Sailor. Some of these beg
 <a href="https://wimlet.com"><img src="assets/products/wimlet.webp" alt="Wimlet: playful water and break reminders on your Mac." width="415"></a>
 <a href="https://bannertrackr.com"><img src="assets/products/bannertrackr.webp" alt="BannerTrackr: track banner views and clicks across sites and newsletters." width="415"></a>
 <a href="https://wumpy.co"><img src="assets/products/wumpy.webp" alt="Wumpy: a free memorial for a pet who has passed away." width="415"></a>
-<a href="https://rgenzon.com/about/"><img src="assets/products/factory.webp" alt="My software factory: how I build them all, with a team of AI agents." width="415"></a>
+<a href="https://rgenzon.com/about/"><img src="assets/products/factory.webp" alt="My software factory: how I build all of these, with help from AI agents." width="415"></a>
 </p>
 
 ## Try one from your AI app
 
 [**Makrly MCP server**](https://github.com/rgenzon/makrly-mcp) connects Makrly to Claude, ChatGPT or Cursor. Your agent turns merged pull requests into updates your customers can read, and nothing publishes until you approve it.
 
-Most of my code lives in private repositories, so the green squares below tell you more than my repo list does.
+Most of my code is private, so you won’t see much of it in my repos.
