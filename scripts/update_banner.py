@@ -50,17 +50,22 @@ def main():
     data = calendar()
     count = f'<tspan fill="{GOLD}">{data["totalContributions"]:,}</tspan> contributions this past year'
     label = "Making software better. I started building so my agency clients and our family businesses could have better software."
-    wide = (text(84, 168, 104, WHITE, "Making software better.", -0.045)
-            + text(88, 250, 39, GRAY, "I started building so my agency clients and our")
-            + text(88, 301, 39, GRAY, "family businesses could have better software.")
-            + text(88, 397, 32, GRAY, count) + grid(data["weeks"], 88, 430, 1424))
-    phone = (text(50, 130, 94, WHITE, "Making", -0.045) + text(50, 226, 94, WHITE, "software better.", -0.045)
+    portrait = (ROOT / "scripts/portrait.svgfrag").read_text()
+    place = lambda x, y, scale: f'<g transform="translate({x} {y}) scale({scale})">{portrait}</g>'
+    wide = (place(1000, 52, 0.56) + text(84, 178, 98, WHITE, "Making software better.", -0.045)
+            + text(88, 260, 37, GRAY, "I started building so my agency clients and our")
+            + text(88, 309, 37, GRAY, "family businesses could have better software.")
+            + text(88, 456, 32, GRAY, count) + grid(data["weeks"], 88, 492, 1424))
+    phone = (place(300, 432, 0.5) + text(50, 130, 94, WHITE, "Making", -0.045)
+             + text(50, 226, 94, WHITE, "software better.", -0.045)
              + text(52, 304, 37, GRAY, "I started building so my agency clients")
              + text(52, 353, 37, GRAY, "and our family businesses could have")
              + text(52, 402, 37, GRAY, "better software.")
-             + text(52, 480, 35, GRAY, count) + grid(data["weeks"][-26:], 52, 510, 696))
-    (ROOT / "assets/banner.svg").write_text(svg(1600, 700, label, wide))
-    (ROOT / "assets/banner-phone.svg").write_text(svg(800, 750, label, phone))
+             + text(50, 700, 78, GOLD, f'{data["totalContributions"]:,}', -0.04)
+             + text(52, 750, 34, GRAY, "contributions") + text(52, 794, 34, GRAY, "this past year")
+             + grid(data["weeks"][-26:], 52, 826, 696))
+    (ROOT / "assets/banner.svg").write_text(svg(1600, 762, label, wide))
+    (ROOT / "assets/banner-phone.svg").write_text(svg(800, 1066, label, phone))
     print(f'{data["totalContributions"]:,} contributions drawn')
 
 
