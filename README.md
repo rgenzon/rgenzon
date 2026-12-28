@@ -3,12 +3,12 @@
 Hi, I’m Rg. I run Enzon Media and serve in the U.S. Navy. I build apps that solve something people actually need.
 
 <p>
-<a href="https://rgenzon.com"><img src="assets/products/key-website.png" alt="rgenzon.com" height="50" width="134"></a>
-<a href="https://rgenzon.com/about/"><img src="assets/products/key-story.png" alt="My story" height="50" width="108"></a>
-<a href="https://rgenzon.com/book/"><img src="assets/products/key-call.png" alt="Book a call" height="50" width="128"></a>
-<a href="https://www.linkedin.com/in/rgenzon"><img src="assets/products/key-linkedin.png" alt="LinkedIn" height="50" width="104"></a>
-<a href="https://x.com/rgenzon"><img src="assets/products/key-x.png" alt="X" height="50" width="58"></a>
-<a href="https://www.threads.com/@rgenzon"><img src="assets/products/key-threads.png" alt="Threads" height="50" width="102"></a>
+<a href="https://rgenzon.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/website-dark.svg"><img src="assets/buttons/website-light.svg" alt="rgenzon.com" height="40" width="124"></picture></a>
+<a href="https://rgenzon.com/about/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/story-dark.svg"><img src="assets/buttons/story-light.svg" alt="My story" height="40" width="96"></picture></a>
+<a href="https://rgenzon.com/book/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/call-dark.svg"><img src="assets/buttons/call-light.svg" alt="Book a call" height="40" width="109"></picture></a>
+<a href="https://www.linkedin.com/in/rgenzon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><img src="assets/buttons/linkedin-light.svg" alt="LinkedIn" height="40" width="94"></picture></a>
+<a href="https://x.com/rgenzon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/x-dark.svg"><img src="assets/buttons/x-light.svg" alt="X" height="40" width="48"></picture></a>
+<a href="https://www.threads.com/@rgenzon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/threads-dark.svg"><img src="assets/buttons/threads-light.svg" alt="Threads" height="40" width="92"></picture></a>
 </p>
 
 ## What I’ve built so far
