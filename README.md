@@ -3,12 +3,12 @@
 Hi, I’m Rg. I run Enzon Media and serve in the U.S. Navy. I build apps that solve something people actually need.
 
 <p>
-<a href="https://rgenzon.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rgenzon.com/assets/github/buttons/website-dark.svg"><img src="https://rgenzon.com/assets/github/buttons/website-light.svg" alt="rgenzon.com" height="40" width="124"></picture></a>
-<a href="https://rgenzon.com/about/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rgenzon.com/assets/github/buttons/story-dark.svg"><img src="https://rgenzon.com/assets/github/buttons/story-light.svg" alt="My story" height="40" width="96"></picture></a>
-<a href="https://rgenzon.com/book/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rgenzon.com/assets/github/buttons/call-dark.svg"><img src="https://rgenzon.com/assets/github/buttons/call-light.svg" alt="Book a call" height="40" width="109"></picture></a>
-<a href="https://www.linkedin.com/in/rgenzon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rgenzon.com/assets/github/buttons/linkedin-dark.svg"><img src="https://rgenzon.com/assets/github/buttons/linkedin-light.svg" alt="LinkedIn" height="40" width="94"></picture></a>
-<a href="https://x.com/rgenzon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rgenzon.com/assets/github/buttons/x-dark.svg"><img src="https://rgenzon.com/assets/github/buttons/x-light.svg" alt="X" height="40" width="48"></picture></a>
-<a href="https://www.threads.com/@rgenzon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rgenzon.com/assets/github/buttons/threads-dark.svg"><img src="https://rgenzon.com/assets/github/buttons/threads-light.svg" alt="Threads" height="40" width="92"></picture></a>
+<a href="https://rgenzon.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rgenzon.com/assets/github/links/website-dark.svg"><img src="https://rgenzon.com/assets/github/links/website-light.svg" alt="Website" height="40" width="91"></picture></a>
+<a href="https://rgenzon.com/about/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rgenzon.com/assets/github/links/story-dark.svg"><img src="https://rgenzon.com/assets/github/links/story-light.svg" alt="My story" height="40" width="96"></picture></a>
+<a href="https://rgenzon.com/book/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rgenzon.com/assets/github/links/call-dark.svg"><img src="https://rgenzon.com/assets/github/links/call-light.svg" alt="Book a call" height="40" width="127"></picture></a>
+<a href="https://www.linkedin.com/in/rgenzon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rgenzon.com/assets/github/links/linkedin-dark.svg"><img src="https://rgenzon.com/assets/github/links/linkedin-light.svg" alt="LinkedIn" height="40" width="36"></picture></a>
+<a href="https://x.com/rgenzon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rgenzon.com/assets/github/links/x-dark.svg"><img src="https://rgenzon.com/assets/github/links/x-light.svg" alt="X" height="40" width="36"></picture></a>
+<a href="https://www.threads.com/@rgenzon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rgenzon.com/assets/github/links/threads-dark.svg"><img src="https://rgenzon.com/assets/github/links/threads-light.svg" alt="Threads" height="40" width="36"></picture></a>
 </p>
 
 ## What I’ve built so far
