@@ -15,7 +15,7 @@ Hi, I’m Rg. I run Enzon Media and serve in the U.S. Navy.
 
 <p align="center">
 <a href="https://handypal.net"><img src="https://rgenzon.com/assets/github/apps/handypal.webp" alt="HandyPal: accessibility tools visitors can use on any website." width="419"></a>
-<a href="https://makrly.com"><img src="https://rgenzon.com/assets/github/apps/makrly.webp" alt="Makrly: turn GitHub changes into product updates and help content." width="419"></a>
+<a href="https://makrly.com"><img src="https://rgenzon.com/assets/github/apps/makrly-bubble.webp" alt="Makrly: turn GitHub changes into product updates and help content." width="419"></a>
 <a href="https://ringotter.com"><img src="https://rgenzon.com/assets/github/apps/ringotter.webp" alt="RingOtter: call and text from your Twilio numbers on your iPhone." width="419"></a>
 <a href="https://consentpop.com"><img src="https://rgenzon.com/assets/github/apps/consentpop.webp" alt="ConsentPop: cookie banners, with a record of what visitors chose." width="419"></a>
 <a href="https://yourmarketingpal.com"><img src="https://rgenzon.com/assets/github/apps/marketingpal.webp" alt="MarketingPal: manage organic Facebook marketing from one Chrome extension." width="419"></a>
