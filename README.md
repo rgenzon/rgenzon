@@ -1,6 +1,6 @@
-<a href="https://rgenzon.com"><picture><source media="(max-width: 600px)" srcset="https://rgenzon.com/assets/github/header-rg-phone.svg"><img src="https://rgenzon.com/assets/github/header-rg.svg" alt="I started building apps because we needed them. First for myself, then for my wife’s business and our family’s. I ended up enjoying it, so now I build for clients and customers too." width="100%"></picture></a>
+<a href="https://rgenzon.com"><picture><source media="(max-width: 600px)" srcset="https://rgenzon.com/assets/github/header-short-phone.svg"><img src="https://rgenzon.com/assets/github/header-short.svg" alt="My wife needed an app, so I built one. Then our family needed one. Then our clients did." width="100%"></picture></a>
 
-Hi, I’m Rg. I run Enzon Media and serve in the U.S. Navy. I build apps that solve something people actually need.
+Hi, I’m Rg. I run Enzon Media and serve in the U.S. Navy.
 
 <p>
 <a href="https://rgenzon.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://rgenzon.com/assets/github/links/website-dark.svg"><img src="https://rgenzon.com/assets/github/links/website-light.svg" alt="Website" height="40" width="91"></picture></a>
