@@ -14,16 +14,16 @@ Hi, I’m Rg. I run Enzon Media and serve in the U.S. Navy. I build apps that so
 ## What I’ve built so far
 
 <p align="center">
-<a href="https://handypal.net"><img src="https://rgenzon.com/assets/github/cards/handypal.webp" alt="HandyPal: accessibility tools visitors can use on any website." width="415"></a>
-<a href="https://makrly.com"><img src="https://rgenzon.com/assets/github/cards/makrly.webp" alt="Makrly: turn GitHub changes into product updates and help content." width="415"></a>
-<a href="https://ringotter.com"><img src="https://rgenzon.com/assets/github/cards/ringotter.webp" alt="RingOtter: call and text from your Twilio numbers on your iPhone." width="415"></a>
-<a href="https://consentpop.com"><img src="https://rgenzon.com/assets/github/cards/consentpop.webp" alt="ConsentPop: cookie banners, with a record of what visitors chose." width="415"></a>
-<a href="https://yourmarketingpal.com"><img src="https://rgenzon.com/assets/github/cards/marketingpal.webp" alt="MarketingPal: manage organic Facebook marketing from one Chrome extension." width="415"></a>
-<a href="https://replydrawer.com"><img src="https://rgenzon.com/assets/github/cards/replydrawer.webp" alt="Reply Drawer: the replies you use most, on your iPhone keyboard." width="415"></a>
-<a href="https://wimlet.com"><img src="https://rgenzon.com/assets/github/cards/wimlet.webp" alt="Wimlet: playful water and break reminders on your Mac." width="415"></a>
-<a href="https://bannertrackr.com"><img src="https://rgenzon.com/assets/github/cards/bannertrackr.webp" alt="BannerTrackr: track banner views and clicks across sites and newsletters." width="415"></a>
-<a href="https://wumpy.co"><img src="https://rgenzon.com/assets/github/cards/wumpy.webp" alt="Wumpy: a free memorial for a pet who has passed away." width="415"></a>
-<a href="https://rgenzon.com/about/"><img src="https://rgenzon.com/assets/github/cards/software-factory.webp" alt="My software factory: how I build all of these, with help from AI agents." width="415"></a>
+<a href="https://handypal.net"><img src="https://rgenzon.com/assets/github/apps/handypal.webp" alt="HandyPal: accessibility tools visitors can use on any website." width="419"></a>
+<a href="https://makrly.com"><img src="https://rgenzon.com/assets/github/apps/makrly.webp" alt="Makrly: turn GitHub changes into product updates and help content." width="419"></a>
+<a href="https://ringotter.com"><img src="https://rgenzon.com/assets/github/apps/ringotter.webp" alt="RingOtter: call and text from your Twilio numbers on your iPhone." width="419"></a>
+<a href="https://consentpop.com"><img src="https://rgenzon.com/assets/github/apps/consentpop.webp" alt="ConsentPop: cookie banners, with a record of what visitors chose." width="419"></a>
+<a href="https://yourmarketingpal.com"><img src="https://rgenzon.com/assets/github/apps/marketingpal.webp" alt="MarketingPal: manage organic Facebook marketing from one Chrome extension." width="419"></a>
+<a href="https://replydrawer.com"><img src="https://rgenzon.com/assets/github/apps/replydrawer.webp" alt="Reply Drawer: the replies you use most, on your iPhone keyboard." width="419"></a>
+<a href="https://wimlet.com"><img src="https://rgenzon.com/assets/github/apps/wimlet.webp" alt="Wimlet: playful water and break reminders on your Mac." width="419"></a>
+<a href="https://bannertrackr.com"><img src="https://rgenzon.com/assets/github/apps/bannertrackr.webp" alt="BannerTrackr: track banner views and clicks across sites and newsletters." width="419"></a>
+<a href="https://wumpy.co"><img src="https://rgenzon.com/assets/github/apps/wumpy.webp" alt="Wumpy: a free memorial for a pet who has passed away." width="419"></a>
+<a href="https://rgenzon.com/about/"><img src="https://rgenzon.com/assets/github/apps/software-factory.webp" alt="My software factory: how I build all of these, with help from AI agents." width="419"></a>
 </p>
 
 ## Try one from your AI app
