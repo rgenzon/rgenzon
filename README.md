@@ -22,7 +22,7 @@ Hi, I’m Rg. I run Enzon Media and serve in the U.S. Navy.
 <a href="https://yourmarketingpal.com"><img src="https://rgenzon.com/assets/github/apps/marketingpal.webp" alt="MarketingPal: manage organic Facebook marketing from one Chrome extension." width="419"></a>
 <a href="https://replydrawer.com"><img src="https://rgenzon.com/assets/github/apps/replydrawer.webp" alt="Reply Drawer: the replies you use most, on your iPhone keyboard." width="419"></a>
 <a href="https://wimlet.com"><img src="https://rgenzon.com/assets/github/apps/wimlet.webp" alt="Wimlet: playful water and break reminders on your Mac." width="419"></a>
-<a href="https://bannertrackr.com"><img src="https://rgenzon.com/assets/github/apps/bannertrackr.webp" alt="BannerTrackr: track banner views and clicks across sites and newsletters." width="419"></a>
+<a href="https://bannertrackr.com"><img src="https://rgenzon.com/assets/github/apps/bannertrackr-popups.webp" alt="bannertrackr: popups and announcement bars for your website." width="419"></a>
 <a href="https://wumpy.co"><img src="https://rgenzon.com/assets/github/apps/wumpy.webp" alt="Wumpy: a free memorial for a pet who has passed away." width="419"></a>
 <a href="https://rgenzon.com/about/"><img src="https://rgenzon.com/assets/github/apps/software-factory.webp" alt="My software factory: how I build all of these, with help from AI agents." width="419"></a>
 </p>
